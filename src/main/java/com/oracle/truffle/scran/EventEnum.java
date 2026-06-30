@@ -1,0 +1,9 @@
+
+
+package com.oracle.truffle.scran;
+
+
+public enum EventEnum {
+    JAVA_ID, JS_EVAL, GENERIC_VAR_WRITE, GENERIC_VAR_READ, FUNC_INVOKE, PROPERTY_WRITE, ROOT_TAG, ROOT_BODY, WRITE_PROPERTY, WRITE_ELEMENT, RETURN_CALL
+
+}
